@@ -58,48 +58,99 @@ project:
         - file: how_tos/machine_learning/index.md
         - file: how_tos/ai/index.md
 
+    # - file: tutorials/index.md
+    #   title: Cloud Computing Examples & Tutorials
+    #   children:
+    #     - title: ICESat-2
+    #       children:
+    #         - file: tutorials/NASA-Earthdata-Cloud-Access/index.md
+    #           children:
+    #             - file: tutorials/NASA-Earthdata-Cloud-Access/1.Intro-Earthdata-Cloud.md
+    #             - file: tutorials/NASA-Earthdata-Cloud-Access/2.earthdata_search.md
+    #             - file: tutorials/NASA-Earthdata-Cloud-Access/3.earthaccess.ipynb
+    #             - file: tutorials/NASA-Earthdata-Cloud-Access/4.icepyx.ipynb
+    #             - file: tutorials/NASA-Earthdata-Cloud-Access/4b.icepyx-ATL06.ipynb
+    #         - file: tutorials/IS2_Landsat_integration/IS2_cloud_Landsat_integration.ipynb
+    #         - file: tutorials/IS2_ATL15_dhdt/ICESat2_ATL15_dhdt.ipynb
+    #         - file: tutorials/IS2_ATL15_surface_height_anomalies/IS2_ATL15_surface_height_anomalies.ipynb
+    #         - file: external/ICESat2_ATL10-h5coro_large_scale_time_series.ipynb
+    #         - file: tutorials/SlideRule_applications/SlideRule_applications.ipynb
+
+    #     - title: SWOT
+    #       # children:
+    #         # - file: tutorials/SWOT/index.md
+    #       children:
+    #         - file: tutorials/SWOT/0_SWOT_LRHR_access.ipynb
+    #         - file: tutorials/SWOT/1_SWOT_HR_coverage.ipynb
+    #         - file: tutorials/SWOT/2_SWOT_HR_vs_ICESat2.ipynb
+
+    #     - title: Landsat & Sentinel (Ice Velocity & Ice Sheet Change)
+    #       children:
+    #         - file: tutorials/ITS_LIVE/ITS_LIVE_plot_point_timeseries.ipynb
+    #         - file: tutorials/GrIMP/GrIMP_tutorial_AGU23.ipynb
+
+    #     - title: Airborne Missions
+    #       children:
+    #         - file: how_tos/data_access/L1B_Waveforms_tutorial.ipynb
+
+    #     - title: Ground-Based Instruments
+    #       children:
+    #         - file: tutorials/Zarr_with_ApRES/ARCOdata_writingZarrs.ipynb
+
+    #     - title: Mission-Agnostic Tools
+    #       children:
+    #         - file: tutorials/Dask/dask_for_geoscientists.ipynb
     - file: tutorials/index.md
       title: Cloud Computing Examples & Tutorials
       children:
-        - title: ICESat-2
-          children:
-            - file: tutorials/NASA-Earthdata-Cloud-Access/index.md
-              children:
-                - file: tutorials/NASA-Earthdata-Cloud-Access/1.Intro-Earthdata-Cloud.md
-                - file: tutorials/NASA-Earthdata-Cloud-Access/2.earthdata_search.md
-                - file: tutorials/NASA-Earthdata-Cloud-Access/3.earthaccess.ipynb
-                - file: tutorials/NASA-Earthdata-Cloud-Access/4.icepyx.ipynb
-                - file: tutorials/NASA-Earthdata-Cloud-Access/4b.icepyx-ATL06.ipynb
-            - file: tutorials/IS2_Landsat_integration/IS2_cloud_Landsat_integration.ipynb
-            - file: tutorials/IS2_ATL15_dhdt/ICESat2_ATL15_dhdt.ipynb
-            - file: tutorials/IS2_ATL15_surface_height_anomalies/IS2_ATL15_surface_height_anomalies.ipynb
-            - file: external/ICESat2_ATL10-h5coro_large_scale_time_series.ipynb
-            - file: tutorials/SlideRule_applications/SlideRule_applications.ipynb
+        - file: tutorials/by_sensor.md
+          title: Browse by Sensor / Data Source
+        - file: tutorials/by_field.md
+          title: Browse by Field
 
-        - title: SWOT
-          # children:
-            # - file: tutorials/SWOT/index.md
-          children:
-            - file: tutorials/SWOT/0_SWOT_LRHR_access.ipynb
-            - file: tutorials/SWOT/1_SWOT_HR_coverage.ipynb
-            - file: tutorials/SWOT/2_SWOT_HR_vs_ICESat2.ipynb
-
-        - title: Landsat & Sentinel (Ice Velocity & Ice Sheet Change)
-          children:
-            - file: tutorials/ITS_LIVE/ITS_LIVE_plot_point_timeseries.ipynb
-            - file: tutorials/GrIMP/GrIMP_tutorial_AGU23.ipynb
-
-        - title: Airborne Missions
-          children:
-            - file: how_tos/data_access/L1B_Waveforms_tutorial.ipynb
-
-        - title: Ground-Based Instruments
-          children:
-            - file: tutorials/Zarr_with_ApRES/ARCOdata_writingZarrs.ipynb
-
-        - title: Mission-Agnostic Tools
-          children:
-            - file: tutorials/Dask/dask_for_geoscientists.ipynb
+        # Notebooks: add them all built and linkable, but hidden from the sidebar
+        - file: tutorials/NASA-Earthdata-Cloud-Access/index.md
+          hidden: true
+        - file: tutorials/NASA-Earthdata-Cloud-Access/1.Intro-Earthdata-Cloud.md
+          hidden: true
+        - file: tutorials/NASA-Earthdata-Cloud-Access/2.earthdata_search.md
+          hidden: true
+        - file: tutorials/NASA-Earthdata-Cloud-Access/3.earthaccess.ipynb
+          hidden: true
+        - file: tutorials/NASA-Earthdata-Cloud-Access/4.icepyx.ipynb
+          hidden: true
+        - file: tutorials/NASA-Earthdata-Cloud-Access/4b.icepyx-ATL06.ipynb
+          hidden: true
+        - file: tutorials/IS2_Landsat_integration/IS2_cloud_Landsat_integration.ipynb
+          hidden: true
+        - file: tutorials/IS2_ATL15_dhdt/ICESat2_ATL15_dhdt.ipynb
+          hidden: true
+        - file: tutorials/IS2_ATL15_surface_height_anomalies/IS2_ATL15_surface_height_anomalies.ipynb
+          hidden: true
+        - file: external/ICESat2_ATL10-h5coro_large_scale_time_series.ipynb
+          hidden: true
+        - file: tutorials/SlideRule_applications/SlideRule_applications.ipynb
+          hidden: true
+        - file: tutorials/SWOT/index.md
+          hidden: true
+        - file: tutorials/SWOT/0_SWOT_LRHR_access.ipynb
+          hidden: true
+        - file: tutorials/SWOT/1_SWOT_HR_coverage.ipynb
+          hidden: true
+        - file: tutorials/SWOT/2_SWOT_HR_vs_ICESat2.ipynb
+          hidden: true
+        - file: tutorials/SWOT/3_SWOT_HR_vs_LR.ipynb
+          hidden: true
+        - file: tutorials/SWOT/SWOT_HR_w_IS2_old.ipynb
+          hidden: true
+        - file: tutorials/ITS_LIVE/ITS_LIVE_plot_point_timeseries.ipynb
+          hidden: true
+        - file: tutorials/GrIMP/GrIMP_tutorial_AGU23.ipynb
+          hidden: true
+        - file: tutorials/Zarr_with_ApRES/ARCOdata_writingZarrs.ipynb
+          hidden: true
+        - file: tutorials/Dask/dask_for_geoscientists.ipynb
+          hidden: true
 
     - file: community/index.md
       title: Community & Contributions
